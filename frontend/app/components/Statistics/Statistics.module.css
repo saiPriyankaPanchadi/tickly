@@ -1,0 +1,98 @@
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0 36px 24px;
+  }
+  
+  .card {
+    position: relative;
+    min-height: 124px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: 0 2px 8px rgb(17 24 39 / 0.04);
+  }
+  
+  .iconWrapper {
+    display: flex;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 22px;
+  }
+  
+  .purple {
+    background: #ede9fe;
+    color: #5b32d6;
+  }
+  
+  .green {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+  
+  .orange {
+    background: #fef3c7;
+    color: #f59e0b;
+  }
+  
+  .pink {
+    background: #fce7f3;
+    color: #ec4899;
+  }
+  
+  .content {
+    position: absolute;
+    top: 18px;
+    left: 76px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .value {
+    color: #111827;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+  }
+  
+  .label {
+    margin-top: 5px;
+    color: #374151;
+    font-size: 13px;
+  }
+  
+  .chart {
+    position: absolute;
+    right: 14px;
+    bottom: 10px;
+    left: 14px;
+    height: 30px;
+  }
+  
+  .chart svg {
+    display: block;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .purpleChart {
+    color: #5b32d6;
+  }
+  
+  .greenChart {
+    color: #22c55e;
+  }
+  
+  .orangeChart {
+    color: #f59e0b;
+  }
+  
+  .pinkChart {
+    color: #fb7185;
+  }

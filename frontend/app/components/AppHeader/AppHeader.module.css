@@ -1,0 +1,110 @@
+.header {
+    display: flex;
+    height: 84px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+    padding: 0 32px;
+  }
+  
+  .menuButton {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: #111827;
+    cursor: pointer;
+  }
+  
+  .menuButton:hover {
+    background: #f3f4f6;
+  }
+  
+  .menuButton svg {
+    height: 22px;
+    width: 22px;
+  }
+  
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .notificationButton {
+    position: relative;
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: #4b5563;
+    cursor: pointer;
+  }
+  
+  .notificationButton:hover {
+    background: #f3f4f6;
+  }
+  
+  .notificationButton svg {
+    height: 21px;
+    width: 21px;
+  }
+  
+  .notificationDot {
+    position: absolute;
+    top: 4px;
+    right: 7px;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: #5b32d6;
+  }
+  
+  .profileButton {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 4px 0;
+  }
+  
+  .avatar {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ede9fe;
+    color: #6d28d9;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  
+  .userName {
+    color: #111827;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .chevron {
+    height: 17px;
+    width: 17px;
+    color: #6b7280;
+  }
+
+  .notificationButton svg {
+    height: 24px;
+    width: 24px;
+  }
