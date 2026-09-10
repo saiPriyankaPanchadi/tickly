@@ -1,0 +1,14 @@
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 278px;
+    gap: 18px;
+    padding: 0 36px 30px;
+  }
+  
+  .mainColumn {
+    min-width: 0;
+  }
+  
+  .sidebarColumn {
+    min-width: 0;
+  }

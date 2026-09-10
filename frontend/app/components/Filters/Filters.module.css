@@ -1,0 +1,86 @@
+.filters {
+    margin-top: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgb(17 24 39 / 0.04);
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  
+  .header h2 {
+    margin: 0;
+    color: #111827;
+    font-size: 14px;
+    font-weight: 650;
+  }
+  
+  .clearButton {
+    border: none;
+    background: transparent;
+    color: #5b32d6;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .filterList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .filterItem {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+  }
+  
+  .checkbox {
+    height: 17px;
+    width: 17px;
+    margin: 0;
+    cursor: pointer;
+    accent-color: #5b32d6;
+  }
+  
+  .icon {
+    display: flex;
+    height: 26px;
+    width: 26px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  
+  .icon svg {
+    height: 14px;
+    width: 14px;
+  }
+  
+  .important {
+    background: #fce7f3;
+    color: #e11d48;
+  }
+  
+  .completed {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+  
+  .today {
+    background: #ede9fe;
+    color: #5b32d6;
+  }
+  
+  .label {
+    color: #374151;
+    font-size: 12px;
+  }

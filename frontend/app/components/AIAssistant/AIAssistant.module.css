@@ -1,0 +1,70 @@
+.assistant {
+    position: relative;
+    margin-top: 14px;
+    overflow: hidden;
+    border-radius: 14px;
+    background: linear-gradient(
+      135deg,
+      #5b32d6,
+      #7c3aed
+    );
+    padding: 18px;
+    color: #ffffff;
+  }
+  
+  .iconWrapper {
+    display: flex;
+    height: 38px;
+    width: 38px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgb(255 255 255 / 0.16);
+  }
+  
+  .iconWrapper svg {
+    height: 20px;
+    width: 20px;
+  }
+  
+  .content {
+    margin-top: 14px;
+  }
+  
+  .content h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 650;
+  }
+  
+  .content p {
+    margin: 6px 0 0;
+    color: rgb(255 255 255 / 0.8);
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  
+  .action {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 16px;
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: 9px;
+    background: rgb(255 255 255 / 0.12);
+    padding: 9px 11px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .action:hover {
+    background: rgb(255 255 255 / 0.2);
+  }
+  
+  .action svg {
+    height: 15px;
+    width: 15px;
+  }

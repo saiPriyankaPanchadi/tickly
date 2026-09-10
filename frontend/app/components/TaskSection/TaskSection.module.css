@@ -1,0 +1,157 @@
+.section {
+    margin: 0 36px 20px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+  }
+  
+  .sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 16px;
+  }
+  
+  .titleContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .titleContainer h2 {
+    margin: 0;
+    color: #111827;
+    font-size: 17px;
+    font-weight: 650;
+  }
+  
+  .count {
+    display: flex;
+    height: 24px;
+    min-width: 24px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ede9fe;
+    color: #5b32d6;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .viewAll {
+    border: none;
+    background: transparent;
+    color: #5b32d6;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  
+  .taskList {
+    border-top: 1px solid #f3f4f6;
+  }
+  
+  .task {
+    display: flex;
+    min-height: 72px;
+    align-items: center;
+    border-bottom: 1px solid #f3f4f6;
+    padding: 12px 16px;
+  }
+  
+  .task:last-child {
+    border-bottom: none;
+  }
+  
+  .checkButton {
+    display: flex;
+    height: 32px;
+    width: 32px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  
+  .checkButton svg {
+    height: 23px;
+    width: 23px;
+  }
+  
+  .incompleteIcon {
+    color: #cbd5e1;
+  }
+  
+  .completedIcon {
+    color: #5b32d6;
+  }
+  
+  .taskContent {
+    min-width: 0;
+    flex: 1;
+    margin-left: 10px;
+  }
+  
+  .taskTitleRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .taskTitle {
+    color: #111827;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .completedTitle {
+    color: #6b7280;
+    text-decoration: line-through;
+  }
+  
+  .importantBadge {
+    border-radius: 999px;
+    background: #fce7f3;
+    padding: 4px 10px;
+    color: #e11d48;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  
+  .dueTime {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: 12px;
+  }
+  
+  .dueTime svg {
+    height: 14px;
+    width: 14px;
+  }
+  
+  .moreButton {
+    display: flex;
+    height: 32px;
+    width: 32px;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #6b7280;
+    cursor: pointer;
+  }
+  
+  .moreButton:hover {
+    color: #111827;
+  }
+  
+  .moreButton svg {
+    height: 18px;
+    width: 18px;
+  }
